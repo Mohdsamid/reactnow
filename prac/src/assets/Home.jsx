@@ -1,8 +1,10 @@
 import React from 'react'
+import Section from './Section'
 
-const Home = () => {
+const Home = ({data}) => {
+  // console.log(data)
   return (
-    <div>Home</div>
+    <div><Section name={data}/></div>
   )
 }
 
