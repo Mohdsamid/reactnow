@@ -11,3 +11,39 @@ button{
 } */
 
 /* Lec-2 26/05*/
+
+div {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 600px;
+  flex-direction: column;
+  gap: 12px;
+  width: 40%;
+  border-radius: 24px;
+  background: #f0eeee5d;
+}
+input{
+  padding: 20px;
+  border-radius: 20px;
+  border:  2px solid grey;
+  color: white;
+  background: #000;
+  font-size: large;
+  font-weight: bolder;
+}
+button{
+  padding: 18px 58px;
+  border-radius: 20px;
+  border:  2px solid grey;
+  font-size: medium;
+  font-weight: bolder;
+
+}
